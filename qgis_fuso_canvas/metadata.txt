@@ -1,0 +1,12 @@
+[general]
+name=Fuso UTM no Canvas
+qgisMinimumVersion=3.22
+description=Exibe a zona UTM do centro da area visivel no canvas do QGIS.
+version=1.4.0
+author=Plugin local
+email=
+about=Mostra a zona UTM do centro da extensao visivel, opcionalmente compara o fuso do CRS do projeto e permite configurar cores e transparencia.
+category=Decorations
+icon=icon.png
+experimental=False
+deprecated=False
